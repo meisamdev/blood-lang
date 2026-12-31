@@ -1,0 +1,7 @@
+namespace hello
+
+/// Prints the greeting through Blood's standard output service.
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    // The question mark passes a write error back to the runtime.
+    std.sys.Stdio.write_out("Hello, Blood!\n")?
+}

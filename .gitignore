@@ -1,0 +1,26 @@
+# Blood caches and native build output
+.blood/
+/build/
+/dist/
+*.o
+*.obj
+*.a
+*.lib
+*.exp
+*.exe
+*.pdb
+*.dll
+*.dylib
+*.so
+*.dSYM/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+secrets/
+
+# Local editor and OS files
+.DS_Store
+*.swp
+*.log

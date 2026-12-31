@@ -1,0 +1,2 @@
+# Keep text files on LF across contributor platforms.
+* text=auto eol=lf

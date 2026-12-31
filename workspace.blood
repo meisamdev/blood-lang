@@ -1,0 +1,5 @@
+Workspace {
+    // Keep this version in sync with the repository's bundled Blood skill.
+    toolchain: "0.0.28"
+    members: ["courses/examples/hello"]
+}
